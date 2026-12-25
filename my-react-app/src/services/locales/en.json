@@ -1,0 +1,24 @@
+{
+  "nav": {
+    "home": "Home",
+    "services": "Services",
+    "departments": "Departments",
+    "login": "Login",
+    "register": "Register",
+    "dashboard": "Dashboard",
+    "logout": "Logout"
+  },
+  "hero": {
+    "tag": "YOUR HEALTH, OUR PRIORITY",
+    "title": "Healthcare that puts you first.",
+    "description": "Plan your hospital visit, track your token and stay informed throughout your consultation journey.",
+    "button": "Explore Services"
+  },
+  "common": {
+    "loading": "Loading...",
+    "save": "Save",
+    "cancel": "Cancel",
+    "search": "Search",
+    "noData": "No records found"
+  }
+}
